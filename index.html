@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MEPT Master Hub — Maritime English Test</title>
+  <title>Maritime English Prep Hub — Practice & Learning</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <style>
     /* ============ BASE ============ */
@@ -61,6 +61,88 @@
 
     .hidden { display: none !important; }
     .container { max-width: 1150px; margin: 0 auto; padding: 0 22px; position: relative; z-index: 1; }
+
+    /* ================================================================
+       DISCLAIMER — top bar + footer notice
+       ================================================================ */
+    .disclaimer-bar {
+      position: relative;
+      z-index: 2;
+      background: rgba(245, 158, 11, 0.09);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.28);
+      padding: 10px 20px;
+      text-align: center;
+      font-size: 11.5px;
+      line-height: 1.75;
+      color: #fcd34d;
+      backdrop-filter: blur(8px);
+    }
+    .disclaimer-bar .db-inner {
+      max-width: 1150px;
+      margin: 0 auto;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 9px;
+    }
+    .disclaimer-bar i {
+      color: #f59e0b;
+      flex-shrink: 0;
+      margin-top: 3px;
+      font-size: 12px;
+    }
+    .disclaimer-bar b { color: #fff; font-weight: 800; }
+    .disclaimer-bar a { color: #7dd3fc; font-weight: 700; text-decoration: none; }
+    .disclaimer-bar a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      .disclaimer-bar { font-size: 10.5px; padding: 9px 14px; }
+      .disclaimer-bar .db-inner { text-align: left; }
+    }
+
+    .disclaimer-box {
+      max-width: 900px;
+      margin: 0 auto 26px;
+      padding: 20px 24px;
+      background: rgba(245, 158, 11, 0.06);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 16px;
+      font-size: 12px;
+      line-height: 1.9;
+      color: #c9bfa3;
+      text-align: center;
+    }
+    .disclaimer-box .dz-title {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #fbbf24;
+      margin-bottom: 10px;
+    }
+    .disclaimer-box b { color: #fff; font-weight: 700; }
+    .disclaimer-box a {
+      color: #38bdf8;
+      font-weight: 800;
+      text-decoration: none;
+      border-bottom: 1px dotted rgba(56, 189, 248, 0.6);
+    }
+    .disclaimer-box a:hover { color: #7dd3fc; border-bottom-style: solid; }
+
+    .dash-disclaimer {
+      margin-top: 22px;
+      padding: 16px 20px;
+      background: rgba(245, 158, 11, 0.06);
+      border: 1px solid rgba(245, 158, 11, 0.22);
+      border-radius: 16px;
+      font-size: 11.5px;
+      line-height: 1.85;
+      color: #c9bfa3;
+      text-align: center;
+    }
+    .dash-disclaimer b { color: #fcd34d; }
+    .dash-disclaimer a { color: #38bdf8; font-weight: 700; text-decoration: none; }
+    .dash-disclaimer a:hover { text-decoration: underline; }
 
     /* ================================================================
        NAVBAR
@@ -577,6 +659,12 @@
       margin-bottom: 26px;
       line-height: 1.65;
     }
+    .login-card .sub span {
+      display: block;
+      font-size: 11px;
+      color: #fbbf24;
+      margin-top: 6px;
+    }
     .input-group { margin-bottom: 16px; }
     .input-group label {
       display: block;
@@ -608,6 +696,13 @@
       font-size: 11.5px;
       color: #8fa6c4;
       margin-top: 7px;
+    }
+    .input-group .hint-warning {
+      display: block;
+      font-size: 11px;
+      color: #fbbf24;
+      margin-top: 8px;
+      line-height: 1.5;
     }
 
     .login-error {
@@ -691,8 +786,8 @@
 
     /* ================================================================
        DASHBOARD
-       ============================
-#dashboard {
+       ================================================================ */
+    #dashboard {
       padding: 20px 0;
       min-height: 100vh;
     }
@@ -791,7 +886,8 @@
       display: inline-block;
     }
     .welcome-user:empty { display: none; }
- /* Voice CTA */
+
+    /* Voice CTA */
     .voice-cta {
       display: flex;
       align-items: center;
@@ -992,6 +1088,23 @@
 <div class="grid-overlay"></div>
 
 <!-- ================================================================
+     TOP DISCLAIMER BAR
+     ================================================================ -->
+<div class="disclaimer-bar">
+  <div class="db-inner">
+    <i class="fas fa-triangle-exclamation"></i>
+    <span>
+      <b>Disclaimer:</b> This is an independent self-learning and exam preparation platform.
+      All courses, practice sets, and mock tests are AI-generated educational simulations created
+      solely for training purposes. This website is <b>NOT</b> an official testing or verification
+      portal and is not affiliated with any official maritime examination authorities or regulatory
+      bodies. For official result verification, please visit
+      <a href="https://MERIGLO.COM" target="_blank" rel="noopener">MERIGLO.COM</a>.
+    </span>
+  </div>
+</div>
+
+<!-- ================================================================
      LANDING PAGE
      ================================================================ -->
 <div id="landing-container">
@@ -1002,8 +1115,8 @@
       <a href="#" class="land-logo">
         <span class="mark">M</span>
         <span class="brand-text">
-          MEPT
-          <small>Maritime English Test</small>
+          Maritime Prep
+          <small>English Test Hub</small>
         </span>
       </a>
       <div class="land-nav-links">
@@ -1251,9 +1364,18 @@
     </section>
 
     <!-- FOOTER -->
+    <div class="disclaimer-box">
+      <span class="dz-title">⚠️ Important Notice</span>
+      This is an independent self-learning and exam preparation platform. All courses, practice sets,
+      and mock tests are <b>AI-generated educational simulations</b> created solely for training purposes.
+      This website is <b>NOT</b> an official testing or verification portal and is not affiliated with any
+      official maritime examination authorities or regulatory bodies. For official result verification,
+      please visit <a href="https://MERIGLO.COM" target="_blank" rel="noopener">MERIGLO.COM</a>.
+    </div>
+
     <div class="land-footer">
       <i class="fas fa-anchor" style="color:#38bdf8;"></i>
-      MEPT <b>Master Hub</b> · Maritime English Test
+      Maritime English <b>Prep Hub</b>
       <br>
       <span style="font-size: 11px;">Copyright &copy; 2026 TTNY Team. All rights reserved.</span>
     </div>
@@ -1266,8 +1388,11 @@
 <div id="login-overlay" class="login-overlay">
   <div class="login-card">
     <button class="login-close" onclick="closeLogin()">×</button>
-    <h2>MEPT Login</h2>
-    <p class="sub">သင့် Username နှင့် Key ကို ထည့်သွင်းပါ</p>
+    <h2>Prep Hub Login</h2>
+    <p class="sub">
+      သင့် Username နှင့် Key ကို ထည့်သွင်းပါ
+      <span><i class="fas fa-info-circle"></i> Independent learning platform. Not affiliated with official MEPT authorities.</span>
+    </p>
 
     <form id="loginForm">
       <div class="input-group">
@@ -1279,6 +1404,7 @@
         <label for="password">Key (သော့)</label>
         <input type="password" id="password" placeholder="သတ်မှတ်ထားသော သော့ကို ရိုက်ထည့်ပါ" autocomplete="off" required>
         <small class="hint">✅ Key တစ်ခုကို Device တစ်ခုမှာသာ Activate လုပ်နိုင်ပါသည်။</small>
+        <small class="hint-warning">⚠️ Key ဝယ်ယူခြင်းသည် လေ့ကျင့်ရေးပစ္စည်းများအတွက်သာဖြစ်ပြီး စာမေးပွဲအောင်မြင်ခွင့် သို့မဟုတ် တရားဝင် Certificate ရရှိရန် အာမခံချက်မဟုတ်ပါ။</small>
       </div>
 
       <button type="submit" class="btn-hero btn-hero-gold" style="width:100%;" id="loginBtn">
@@ -1309,14 +1435,14 @@
   <div class="container">
 
     <div class="dash-navbar">
-      <h1>MEPT Master Hub</h1>
+      <h1>Maritime English Prep Hub</h1>
       <button id="logoutBtn" class="btn-logout">
         <i class="fas fa-sign-out-alt"></i> Logout
       </button>
     </div>
 
     <div class="dash-hero">
-      <h2>Welcome to MEPT Master Hub! 👋</h2>
+      <h2>Welcome to Maritime English Prep Hub! 👋</h2>
       <marquee behavior="scroll" direction="left">
         Copyright &copy; 2026 TTNY Team. All rights reserved.
       </marquee>
@@ -1361,7 +1487,10 @@
       <div class="dash-card">
         <div class="dash-card-icon">📝</div>
         <h3>MEPT Mock Test</h3>
-        <p>Exam မဖြေမီ အစမ်းဖြေကြည့်ပြီး ကိုယ့် Level ဘယ်လောက်ရှိလဲ မှန်းဆနိုင်ပါသည်။</p>
+        <p>
+          Exam မဖြေမီ အစမ်းဖြေကြည့်ပြီး ကိုယ့် Level ဘယ်လောက်ရှိလဲ မှန်းဆနိုင်ပါသည်။<br><br>
+          <span style="color:#fbbf24; font-size:12px; font-weight:bold;">* This is a practice score, not an official MEPT result.</span>
+        </p>
         <a href="mocktest.html" class="dash-card-btn">
           <span>အစမ်းဖြေမည်</span> <i class="fas fa-arrow-right"></i>
         </a>
@@ -1406,6 +1535,15 @@
         </a>
       </div>
 
+    </div>
+
+    <!-- DASHBOARD DISCLAIMER -->
+    <div class="dash-disclaimer">
+      <b>Disclaimer:</b> Independent self-learning platform — all courses, practice sets and mock tests
+      are AI-generated educational simulations for training purposes only. Not an official testing or
+      verification portal; not affiliated with any maritime examination authority or regulatory body.
+      For official verification visit
+      <a href="https://MERIGLO.COM" target="_blank" rel="noopener">MERIGLO.COM</a>.
     </div>
 
   </div>
